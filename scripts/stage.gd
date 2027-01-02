@@ -143,10 +143,10 @@ func _build() -> void:
 		rng.seed = r * 77 + 5
 		for x in 6:
 			for z in 6:
-				var c := Color(l.floor if (x + z) % 2 else l.floor2).lightened(rng.randf() * 0.07)
+				var c := Color(l.floor if (x + z) % 2 else l.floor2).lightened(rng.randf() * 0.02)
 				still("tile", Vector3(-3.75 + x * 1.5, -0.03 * rng.randf(), -3.75 + z * 1.5), (rng.randi() % 4) * PI * 0.5, 1.53, c)
 		# Every room has other things along its walls.
-		for i in 9:
+		for i in 4:
 			var what: String = l.stuff[rng.randi() % 5]
 			var side := rng.randi() % 3
 			var along := rng.randf_range(-3.6, 2.2)

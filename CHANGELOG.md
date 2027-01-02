@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.2.1 - 2027-01-02
+The explorer and the people at the camp are now human. Rooms are less cluttered and easier to read.
+
 ## 0.2.0 - 2027-01-02
 The dungeon is now real 3D with light from your own lantern. Turn each room with your finger.
 

@@ -6,7 +6,7 @@ from models_common import *
 WOOD, DARKWOOD, STONE, GOLD, IRON = '#9a6a42', '#5f3f2a', ('#4f5a58', '#98a59c'), '#ffc62e', '#6a7080'
 bit(); cloud(); slab(); disc(); star(); pine(c=('#1f5a4c', '#3f8f70')); rock('rock', ('#5a5f6a', '#a0a6b0')); grass(c=('#3a7a4a', '#7ac06c')); flower(c='#9ad8ff'); bush()
 
-# ---- the fox with the lantern ----
+# ---- the explorer with the lantern ----
 def gear(m):
     m.ring(.06, .016, (.44, .44, .24), IRON, n=12, m=6, joint=HAND); m.cyl(.1, .04, (.44, .33, .24), IRON, top=.05, n=10, joint=HAND)
     m.cyl(.085, .2, (.44, .13, .24), '#ffb84a', n=10, mat=GLOW, joint=HAND); m.cyl(.1, .04, (.44, .09, .24), IRON, n=10, joint=HAND)
@@ -14,10 +14,9 @@ def gear(m):
     j = leg(.8, .84)
     m.box((.06, .14, .06), (-.42, .42, .17), DARKWOOD, bevel=.02, joint=j, r=(70, 0, 0)); m.box((.22, .05, .07), (-.42, .48, .3), GOLD, bevel=.02, mat=METAL, joint=j)
     m.box((.09, .6, .03), (-.42, .48, .34), '#dfe8f4', bevel=.012, mat=METAL, joint=j, r=(70, 0, 0), taper=.6)
-    # cape and bag
-    m.blob([((0, .8, -.2), (.3, .2, .12), '#3f8a4a'), ((0, .55, -.3), (.34, .3, .07), '#357a42'), ((0, .36, -.34), (.38, .12, .06), '#2c6a3a')], voxel=.05, ratio=.5); m.ring(.25, .07, (0, .93, 0), '#3f8a4a', r=(88, 0, 0)); m.ball(.05, (0, .9, .28), GOLD, mat=METAL)
-    m.cyl(.12, .46, (-.23, .95, -.34), '#b98a5a', r=(0, 0, -90), n=12); [m.ring(.125, .02, (x, .95, -.34), DARKWOOD, r=(0, 90, 0), n=12, m=5) for x in (-.1, .1)]
-biped('hero', 'fox', '#c08a4a', '#5f4a3a', hold=gear, feet='#4a3226')
+    # a short cape and a bag
+    m.box((.36, .5, .05), (0, .42, -.2), '#3f8a4a', bevel=.025, r=(-6, 0, 0)); m.ring(.13, .045, (0, 1.0, 0), '#3f8a4a', r=(90, 0, 0), n=16)
+human('hero', '#c98a5a', '#3a1a10', '#d89a4a', '#5f4a3a', 'tail', hold=gear)
 
 # ---- who lives below; about 1.5 high ----
 m = Model('slime'); m.blob([((0, .34, 0), (.66, .42, .6), '#6ade4a'), ((0, .78, 0), (.44, .42, .42), '#8cf05a'), ((.5, .12, .3), (.24, .14, .22), '#5acc3f'), ((-.55, .12, .1), (.26, .14, .24), '#5acc3f'), ((.1, .1, -.5), (.3, .12, .2), '#5acc3f')], voxel=.06, ratio=.5, mat=SHINY)
@@ -149,8 +148,9 @@ m = Model('tent'); m.roof((1.9, 1.35, 1.7), (0, 0, 0), '#d8643a', r=(0, 90, 0), 
 m = Model('fire'); [m.cyl(.07, .7, (.3 * math.cos(a), .04, .3 * math.sin(a)), DARKWOOD, n=8, r=(0, -math.degrees(a), 66)) for a in (0, 1.6, 3.1, 4.7)]; [m.ball((.12, .09, .11), (.46 * math.cos(a), .06, .46 * math.sin(a)), ('#5a5f6a', '#9aa0aa'), lumps=.2, seed=int(a * 3)) for a in [i * .7 for i in range(9)]]
 m = Model('flame', ground=False, ao=0); m.ball((.14, .3, .14), (0, .22, 0), '#ff8a1e', mat=GLOW, joint=sway(5)); m.ball((.08, .18, .08), (0, .16, .05), '#ffe06a', mat=GLOW, joint=sway(5)); m.cyl(.1, .3, (0, .3, 0), '#ff8a1e', top=.003, n=8, bevel=0, mat=GLOW, joint=sway(6))
 m = Model('mouth', ao=.9); [m.ball((r, h, .9), (x, y, z), ('#3f4a58', '#8f9aa8'), lumps=.28, seed=i, n=3) for i, (x, y, z, r, h) in enumerate(((-1.9, .8, 0, 1.0, 1.5), (1.9, .8, 0, 1.0, 1.5), (0, 3.0, -.1, 1.7, .8), (-2.9, .4, -.3, .9, 1.0), (2.9, .4, -.3, .9, 1.0), (-1.2, 2.3, -.1, .9, .9), (1.2, 2.3, -.1, .9, .9), (0, 1.6, -.9, 2.0, 1.9)))]; m.box((2.0, 2.2, .1), (0, 0, .25), '#0c0a18', bevel=0); frame_z = m.base; m.base = Matrix.Translation((0, 0, .5)); [m.cyl(.16, 1.55, (1.0 * k, 0, 0), ('#7a8480', '#c0cac0'), n=10) for k in (-1, 1)]; m.ring(1.0, .17, (0, 1.5, 0), ('#7a8480', '#c0cac0'), arc=180, n=14, m=8); m.box((.4, .5, .36), (0, 2.34, .04), ('#7a8480', '#c0cac0'), bevel=.05); m.base = frame_z; [m.ball((.5, .09, .4), (x, y, .2), '#4f8a4a', lumps=.3) for x, y in ((-1.4, 3.2), (1.0, 3.6), (2.6, 1.3))]
-def lute(m): m.ball((.2, .26, .08), (.15, .55, .32), '#c98a4a', mat=SHINY, r=(0, 0, 40)); m.box((.05, .5, .04), (-.02, .66, .33), DARKWOOD, r=(0, 0, 50), bevel=.01)
+def lute(m): m.ball((.2, .26, .08), (.12, .55, .24), '#c98a4a', mat=SHINY, r=(0, 0, 40)); m.box((.05, .5, .04), (-.05, .66, .25), DARKWOOD, r=(0, 0, 50), bevel=.01)
 def ladle(m): m.cyl(.025, .6, (.42, .3, .25), WOOD, n=6, joint=HAND, r=(20, 0, 0))
-biped('bard', 'rabbit', '#5a8ae0', '#4a4a70', hat=cap('#e8584a'), hold=lute); biped('cook', 'bear', '#e8a04a', '#5a4a3a', apron='#fff4e0', hat=chef, hold=ladle); biped('smith', 'badger', '#7a5a8a', '#3f3a4a', apron='#8a5a3a'); biped('mapper', 'owl', '#4a9a8a', '#4a4a5a', scarf='#ffc62e')
+human('bard', '#e8b48a', '#a84a20', '#5a8ae0', '#4a4a70', hat='cap', hatc='#e8584a', hold=lute); human('cook', '#8a5432', '#1c1210', '#e8a04a', '#5a4a3a', hat='chef', apron='#fff4e0', hold=ladle, wide=1.2)
+human('smith', '#a8683e', '#1c1210', '#7a5a8a', '#3f3a4a', 'bald', apron='#8a5a3a', beard='#1c1210', wide=1.15); human('mapper', '#f0c8a4', '#dcdcd6', '#4a9a8a', '#4a9a8a', 'bun', skirt=True)
 m = Model('pot'); m.ball((.3, .24, .3), (0, .62, 0), '#3a3f4a', mat=METAL); m.cyl(.25, .04, (0, .78, 0), '#e8984a', n=16); [m.tube([(.5 * math.cos(a), 0, .5 * math.sin(a)), (0, 1.3, 0)], .025, DARKWOOD, n=5) for a in (.5, 2.6, 4.7)]; m.cyl(.012, .5, (0, .8, 0), IRON, n=5, bevel=0)
 save(HERE + '/../assets/models.bin')

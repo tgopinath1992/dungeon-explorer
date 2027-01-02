@@ -4,7 +4,7 @@
   "name": "Dungeon Explorer",
   "tagline": "One lantern, one endless dungeon.",
   "description": "Go down with one lantern, choose your door and decide how bright to shine. Four guardians, each with its own rule, and no last floor.",
-  "overview": "A small fox, a lantern and a dark gate: that is all you need. Every room has three doors, and how much you see of them depends on your light. Dim hides you but keeps the doors secret. Bright shows everything and finds more treasure, but creatures hit harder and your oil runs out. Your explorer strikes alone; tap to help. Go home whenever you like and keep the whole bag, or stay one room longer and risk half of it. A moth that loves light, a shadow that fears it, a golem with a glowing heart and a king who breathes fire are waiting. Left alone, the explorer finds the way without you. This is an early, small version in English. It runs in the browser and has not been tested on many phones yet.",
+  "overview": "A young explorer, a lantern and a dark gate: that is all you need. Every room has three doors, and how much you see of them depends on your light. Dim hides you but keeps the doors secret. Bright shows everything and finds more treasure, but creatures hit harder and your oil runs out. Your explorer strikes alone; tap to help. Go home whenever you like and keep the whole bag, or stay one room longer and risk half of it. A moth that loves light, a shadow that fears it, a golem with a glowing heart and a king who breathes fire are waiting. Left alone, the explorer finds the way without you. This is an early, small version in English. It runs in the browser and has not been tested on many phones yet.",
   "category": "Progression Universe",
   "alsoIn": [
     "Casual",
@@ -20,22 +20,22 @@
   "screenshots": [
     {
       "src": "/games/dungeon-explorer/screen-desktop.jpg",
-      "alt": "A fox with a lantern looks at a chest, a wisp and a spring in front of three doors",
+      "alt": "An explorer with a lantern looks at a chest, a wisp and a spring in front of three doors",
       "kind": "desktop"
     },
     {
       "src": "/games/dungeon-explorer/screen-desktop-2.jpg",
-      "alt": "The fox before a huge crystal golem whose heart glows blue",
+      "alt": "The explorer before a huge crystal golem whose heart glows blue",
       "kind": "desktop"
     },
     {
       "src": "/games/dungeon-explorer/screen-phone.jpg",
-      "alt": "A fox with a lantern looks at a chest, a wisp and a spring in front of three doors, on a phone",
+      "alt": "An explorer with a lantern looks at a chest, a wisp and a spring in front of three doors, on a phone",
       "kind": "phone"
     },
     {
       "src": "/games/dungeon-explorer/screen-phone-2.jpg",
-      "alt": "The fox before a huge crystal golem whose heart glows blue, on a phone",
+      "alt": "The explorer before a huge crystal golem whose heart glows blue, on a phone",
       "kind": "phone"
     }
   ],
@@ -44,7 +44,7 @@
   "googlePlayUrl": null,
   "appStoreUrl": null,
   "sourceUrl": "https://github.com/tgopinath1992/dungeon-explorer",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "updatedDate": "2027-01-02",
   "playerMode": [
     "single"
@@ -85,6 +85,7 @@
   "privacyUrl": "/privacy",
   "releaseDate": "2027-01-02",
   "releaseNotes": [
+    "The explorer and the people at the camp are now human. Rooms are less cluttered and easier to read.",
     "The dungeon is now real 3D with light from your own lantern. Turn each room with your finger.",
     "First playable version, small on purpose."
   ],
