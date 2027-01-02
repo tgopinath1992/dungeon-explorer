@@ -10,7 +10,7 @@
     "Adventure",
     "Incremental"
   ],
-  "version": "0.2.1",
+  "version": "0.2.2",
   "status": "vertical-slice",
   "android_package": "com.baniantree.dungeonexplorer",
   "platforms": [

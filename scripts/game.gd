@@ -297,7 +297,7 @@ func tick(delta: float) -> void:
 func worth() -> float:
 	return coins(maxi(start * 10 + 5, 1)) * 0.25 / float(cfg.loot[shine()])
 
-## The autopilot explores like a careful player. It never goes home by itself before it must.
+## A careful player, for the tests. It never goes home by itself before it must.
 func help(seconds: float) -> String:
 	_think += seconds
 	match mode:

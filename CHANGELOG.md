@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.2.2 - 2027-01-02
+You play by hand now: the Auto button is gone. Everything you buy still works for you. The speed button stays.
+
 ## 0.2.1 - 2027-01-02
 The explorer and the people at the camp are now human. Rooms are less cluttered and easier to read.
 

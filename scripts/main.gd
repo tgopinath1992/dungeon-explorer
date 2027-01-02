@@ -100,26 +100,11 @@ func _make_stage() -> Control:
 	return view
 
 func _next_light() -> void:
-	# A hand on the lantern means that the player decides.
-	_hand_light = 12.0
 	game.light = (game.light + 1) % 3
 	BT.audio.play("step", 1.3, 0.5)
 
-var _hand_light := 0.0
-
 func _worth() -> float:
 	return game.worth()
-
-func _auto() -> void:
-	var light := game.light
-	_hand_light -= 0.35
-	var did := game.help(0.35)
-	if _hand_light > 0.0:
-		game.light = light
-	if did == "door" or did == "begin":
-		BT.audio.play("step", 1.0, 0.5)
-	if auto_buy(game.gear, 1.0) or auto_buy(game.charms, 1.0):
-		game.stats.add("buys")
 
 func _make_hud() -> void:
 	_money = dark_panel()
@@ -223,7 +208,6 @@ func _tab_run() -> void:
 		c.add_child(BTUI.icon(load("res://assets/things/lantern.webp"), 60 + 12 * i))
 		words(c, BT.t("light.%d" % i), BT.t("light.%d.info" % i))
 		var b := side_button(c, "", col("accent"), func() -> void:
-			_hand_light = 12.0
 			game.light = i)
 		live.append(func() -> void:
 			b.text = BT.t("light.on") if game.light == i else BT.t("light.%d" % i)
