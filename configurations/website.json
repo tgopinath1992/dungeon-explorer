@@ -4,7 +4,7 @@
   "name": "Dungeon Explorer",
   "tagline": "One lantern, one endless dungeon.",
   "description": "Go down with one lantern, choose your door and decide how bright to shine. Four guardians, each with its own rule, and no last floor.",
-  "overview": "A young explorer, a lantern and a dark gate: that is all you need. Every room has three doors, and how much you see of them depends on your light. Dim hides you but keeps the doors secret. Bright shows everything and finds more treasure, but creatures hit harder and your oil runs out. Your explorer strikes alone; tap to help. Go home whenever you like and keep the whole bag, or stay one room longer and risk half of it. A moth that loves light, a shadow that fears it, a golem with a glowing heart and a king who breathes fire are waiting. Left alone, the explorer finds the way without you. This is an early, small version in English. It runs in the browser and has not been tested on many phones yet.",
+  "overview": "A young explorer, a lantern and a dark gate: that is all you need. Every room has three doors, and how much you see of them depends on your light. Dim hides you but keeps the doors secret. Bright shows everything and finds more treasure, but creatures hit harder and your oil runs out. Your explorer strikes alone; tap to help. Go home whenever you like and keep the whole bag, or stay one room longer and risk half of it. A moth that loves light, a shadow that fears it, a golem with a glowing heart and a king who breathes fire are waiting. Left alone, the explorer finds the way without you. It runs in the browser and has not been tested on many phones yet. It runs in the browser and has not been tested on many phones yet.",
   "category": "Progression Universe",
   "alsoIn": [
     "Casual",
@@ -54,7 +54,7 @@
   "difficulty": "Easy",
   "difficultyLevels": [],
   "featured": false,
-  "status": "beta",
+  "status": "live",
   "forKids": false,
   "ageRange": "10+",
   "devices": [
