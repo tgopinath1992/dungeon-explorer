@@ -210,7 +210,7 @@ func _tab_run() -> void:
 			var r: Dictionary = game.cfg.regions[i]
 			var h := card()
 			h.add_child(BTUI.icon(load("res://assets/creatures/%s.webp" % r.boss), 88))
-			words(h, BT.t("run.from", {"n": BT.t("region." + r.id), "r": i * 10 + 1}), BT.t("foe." + r.boss) + ("  ✓" if i < game.bosses else ""))
+			words(h, BT.t("run.from", {"n": BT.t("region." + r.id), "r": i * 10 + 1}), BT.t("foe." + r.boss) + ("  ·  " + BT.t("ui.done") if i < game.bosses else ""))
 			side_button(h, BT.t("run.start"), col("good"), func() -> void: game.begin(i))
 		return
 	var h := card()
@@ -226,7 +226,7 @@ func _tab_run() -> void:
 			_hand_light = 12.0
 			game.light = i)
 		live.append(func() -> void:
-			b.text = "✓" if game.light == i else BT.t("light.%d" % i)
+			b.text = BT.t("light.on") if game.light == i else BT.t("light.%d" % i)
 			b.disabled = game.light == i)
 
 func _tab_levels(l: BTLevels, kind: String) -> void:

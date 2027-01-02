@@ -127,5 +127,7 @@
  "goal.foes": "Beat {n} creatures",
  "goal.chests": "Open {n} treasures",
  "goal.rooms": "Pass {n} rooms",
- "goal.bosses": "Beat the next guardian"
+ "goal.bosses": "Beat the next guardian",
+ "ui.done": "Done",
+ "light.on": "Lit now"
 }
