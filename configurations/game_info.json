@@ -1,21 +1,29 @@
 {
- "id": "dungeon-explorer",
- "title": "Dungeon Explorer",
- "slug": "dungeon-explorer",
- "order": 10,
- "tagline": "One lantern, one endless dungeon.",
- "category": "Progression Universe",
- "tags": [
-  "RPG",
-  "Adventure",
-  "Incremental"
- ],
- "version": "0.0.0",
- "status": "planned",
- "android_package": "com.baniantree.dungeonexplorer",
- "platforms": [],
- "languages": [
-  "en"
- ],
- "accessibility": []
+  "id": "dungeon-explorer",
+  "title": "Dungeon Explorer",
+  "slug": "dungeon-explorer",
+  "order": 10,
+  "tagline": "One lantern, one endless dungeon.",
+  "category": "Progression Universe",
+  "tags": [
+    "RPG",
+    "Adventure",
+    "Incremental"
+  ],
+  "version": "0.1.0",
+  "status": "vertical-slice",
+  "android_package": "com.baniantree.dungeonexplorer",
+  "platforms": [
+    "Web",
+    "Android"
+  ],
+  "languages": [
+    "en"
+  ],
+  "accessibility": [
+    "Keyboard play",
+    "Less movement",
+    "High contrast",
+    "Larger text"
+  ]
 }

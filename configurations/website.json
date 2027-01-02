@@ -3,8 +3,8 @@
   "slug": "dungeon-explorer",
   "name": "Dungeon Explorer",
   "tagline": "One lantern, one endless dungeon.",
-  "description": "One lantern, one endless dungeon. Light is the resource: a brighter lantern shows more but wakes more.",
-  "overview": "Dungeon Explorer is a planned game in the Progression Universe. Choose a path, fight and loot automatically, then return to camp to grow stronger. You climb step by step: ten regions, each with a boss that changes how you play. What makes it different: light is the resource: a brighter lantern shows more but wakes more. The game has not been built yet, so there is nothing to play or download, and details may change.",
+  "description": "Go down with one lantern, choose your door and decide how bright to shine. Four guardians, each with its own rule, and no last floor.",
+  "overview": "A small fox, a lantern and a dark gate: that is all you need. Every room has three doors, and how much you see of them depends on your light. Dim hides you but keeps the doors secret. Bright shows everything and finds more treasure, but creatures hit harder and your oil runs out. Your explorer strikes alone; tap to help. Go home whenever you like and keep the whole bag, or stay one room longer and risk half of it. A moth that loves light, a shadow that fears it, a golem with a glowing heart and a king who breathes fire are waiting. Left alone, the explorer finds the way without you. This is an early, small version in English. It runs in the browser and has not been tested on many phones yet.",
   "category": "Progression Universe",
   "alsoIn": [
     "Casual",
@@ -17,13 +17,34 @@
     "progression"
   ],
   "coverImage": "/games/dungeon-explorer/card.jpg",
-  "screenshots": [],
+  "screenshots": [
+    {
+      "src": "/games/dungeon-explorer/screen-desktop.jpg",
+      "alt": "A fox with a lantern in a mossy hall, with three doors to choose from",
+      "kind": "desktop"
+    },
+    {
+      "src": "/games/dungeon-explorer/screen-desktop-2.jpg",
+      "alt": "The fox before a huge crystal golem whose heart glows blue",
+      "kind": "desktop"
+    },
+    {
+      "src": "/games/dungeon-explorer/screen-phone.jpg",
+      "alt": "A fox with a lantern in a mossy hall, with three doors to choose from, on a phone",
+      "kind": "phone"
+    },
+    {
+      "src": "/games/dungeon-explorer/screen-phone-2.jpg",
+      "alt": "The fox before a huge crystal golem whose heart glows blue, on a phone",
+      "kind": "phone"
+    }
+  ],
   "trailerUrl": null,
-  "gameUrl": null,
+  "gameUrl": "https://dungeon-explorer-web.vercel.app",
   "googlePlayUrl": null,
   "appStoreUrl": null,
   "sourceUrl": "https://github.com/tgopinath1992/dungeon-explorer",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "updatedDate": "2027-01-02",
   "playerMode": [
     "single"
@@ -33,7 +54,7 @@
   "difficulty": "Easy",
   "difficultyLevels": [],
   "featured": false,
-  "status": "coming-soon",
+  "status": "beta",
   "forKids": false,
   "ageRange": "10+",
   "devices": [
@@ -43,15 +64,32 @@
     "Desktop"
   ],
   "features": [
-    "Light is the resource: see more, wake more",
-    "Ten regions, each with its own boss",
-    "Explore, then return to camp to grow stronger",
-    "Choose your own path each time"
+    "Light is the choice: see more and find more, or stay hidden",
+    "Three doors in every room",
+    "Four guardians, each with its own rule",
+    "Gear for coins and lasting charms for gems",
+    "An autopilot you can switch on and off, and 1×, 2× and 4× speed",
+    "Never loses more than half of one bag",
+    "Saves on your device, with no login"
   ],
   "howToPlay": [
-    "Choose a path, fight and loot automatically, then return to camp to grow stronger.",
-    "Ten regions, each with a boss that changes how you play.",
-    "Light is the resource: a brighter lantern shows more but wakes more."
+    "Tap the gate to go in, then choose a door.",
+    "Tap the lantern to change the light, and tap the room to strike.",
+    "Go home to keep everything in your bag.",
+    "Buy a better sword and shield, then go deeper."
   ],
-  "accent": "#E8B04A"
+  "accent": "#E8B04A",
+  "iconImage": "/games/dungeon-explorer/icon.jpg",
+  "supportUrl": "https://github.com/tgopinath1992/dungeon-explorer/issues/new/choose",
+  "privacyUrl": "/privacy",
+  "releaseDate": "2027-01-02",
+  "releaseNotes": [
+    "First playable version, small on purpose."
+  ],
+  "accessibility": [
+    "Keyboard play",
+    "Less movement",
+    "High contrast",
+    "Larger text"
+  ]
 }

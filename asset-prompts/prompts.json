@@ -4,6 +4,36 @@
    "size": "1536x1024",
    "transparent": false,
    "prompt": "Create an image, landscape 3:2 (1536x1024). Key art for a game called Dungeon Explorer: a brilliant ornate brass lantern standing on a stone step in the centre, throwing warm golden light into a vast ancient underground hall with carved arches, a winding stair going down, a half-open treasure chest, glowing blue mushrooms, and pairs of curious eyes shining in the dark edges. Mysterious, not frightening. Main subject centred, with spare room at left and right. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, warm key light, cool rim light, crisp silhouettes, saturated but natural colours. No people, no hands, no text, no letters, no logos, no watermark."
+  },
+  "deep-creatures": {
+   "size": "1536x1024",
+   "transparent": true,
+   "prompt": "Create an image, landscape 1536x1024, fully transparent background. A game sprite sheet: exactly 12 separate fantasy characters in a strict grid of 4 columns and 3 rows, each centred in its cell, same visual size, full body, clear empty space between them, nothing touching. The first one faces RIGHT, all the others face LEFT. Row 1: a brave little fox explorer on two legs with a green cloak and a small backpack, holding up a glowing brass lantern; a grumpy green slime; a small purple bat; a walking brown mushroom creature. Row 2: a round grey stone spirit; a blue ghost wisp; a beetle with a shiny copper shell; a little orange fire imp. Row 3, bigger looking bosses: a giant pale moth with glowing wing spots; a tall dark shadow with two bright eyes; a huge crystal golem; a fire lizard king with a crown. Premium stylised 3D mobile game art, chunky rounded shapes, mischievous but not scary, rich painterly materials, light from above, crisp silhouettes, saturated but natural colours. No people, no blood, no text, no letters, no grid lines, no watermark."
+  },
+  "deep-things": {
+   "size": "1536x1024",
+   "transparent": true,
+   "prompt": "Create an image, landscape 1536x1024, fully transparent background. A game sprite sheet: exactly 12 separate objects in a strict grid of 4 columns and 3 rows, each centred in its cell, same visual size, clear empty space between them, nothing touching. Row 1: a glowing brass lantern; a short sword with a leather grip; a round wooden shield with an iron rim; a red healing potion. Row 2: a closed treasure chest; an open treasure chest full of gold; a pile of gold coins; a blue glowing gem. Row 3: a small camp tent; a glass flask of golden lamp oil; a leather travel boot; an old iron key. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, light from above, crisp silhouettes, saturated but natural colours. No people, no text, no letters, no grid lines, no watermark."
+  },
+  "deep-camp": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A game background: a cosy explorer camp at night in front of an ancient dungeon entrance, seen straight on; the lower half is flat, empty ground of packed earth and grass; a large dark stone archway with stairs going down in the middle distance, a small campfire at the far left edge, pine trees and a starry blue sky. Calm, uncluttered middle and foreground. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, saturated but natural colours. No people, no animals, no tent, no text, no letters, no watermark."
+  },
+  "deep-hall": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A game background: a long mossy underground stone hall seen straight on; the lower half is a broad, flat, empty floor of old paving stones; thick carved pillars with vines and small glowing blue mushrooms only at the left and right edges, three dark arched doorways in the back wall. Calm, empty, uncluttered middle and foreground, evenly lit. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, saturated but natural colours. No people, no creatures, no text, no letters, no watermark."
+  },
+  "deep-crystal": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A game background: a wide underground crystal cavern seen straight on; the lower half is a broad, flat, empty floor of smooth dark blue rock; huge glowing blue and violet crystals only at the left and right edges, three dark cave openings in the back wall, a still underground lake between them. Calm, empty, uncluttered middle and foreground, evenly lit. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, saturated but natural colours. No people, no creatures, no text, no letters, no watermark."
+  },
+  "deep-fire": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A game background: a grand underground throne hall deep inside a volcano seen straight on; the lower half is a broad, flat, empty floor of dark basalt tiles with thin glowing cracks; lava falls and carved basalt pillars only at the left and right edges, three tall dark doorways in the back wall. Calm, empty, uncluttered middle and foreground, evenly lit. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, saturated but natural colours. No people, no creatures, no throne, no text, no letters, no watermark."
   }
  }
 }

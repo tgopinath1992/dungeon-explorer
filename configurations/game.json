@@ -1,0 +1,185 @@
+{
+ "offline_cap_hours": 8,
+ "walk": 1.5,
+ "hero_hp": 46,
+ "hero_hit": 5.5,
+ "foe_hp": 17,
+ "foe_hit": 4.3,
+ "foe_coins": 6,
+ "hp_growth": 1.13,
+ "hit_growth": 1.112,
+ "coin_growth": 1.125,
+ "oil": 70,
+ "burn": [
+  0.45,
+  1.0,
+  1.9
+ ],
+ "loot": [
+  0.85,
+  1.0,
+  1.5
+ ],
+ "danger": [
+  0.8,
+  1.0,
+  1.25
+ ],
+ "regions": [
+  {
+   "id": "hall",
+   "scene": "hall",
+   "foes": [
+    "slime",
+    "bat"
+   ],
+   "boss": "moth"
+  },
+  {
+   "id": "crypt",
+   "scene": "hall",
+   "foes": [
+    "mushroom",
+    "wisp"
+   ],
+   "boss": "shadow"
+  },
+  {
+   "id": "crystal",
+   "scene": "crystal",
+   "foes": [
+    "beetle",
+    "stone"
+   ],
+   "boss": "golem"
+  },
+  {
+   "id": "fire",
+   "scene": "fire",
+   "foes": [
+    "imp",
+    "wisp"
+   ],
+   "boss": "king"
+  }
+ ],
+ "doors": {
+  "foe": 5,
+  "chest": 2.2,
+  "spring": 1.5,
+  "oil": 1.5,
+  "elite": 1.2
+ },
+ "gear": [
+  {
+   "id": "sword",
+   "base_cost": 18,
+   "growth": 1.42,
+   "max_level": 60,
+   "currency": "coins"
+  },
+  {
+   "id": "shield",
+   "base_cost": 16,
+   "growth": 1.42,
+   "max_level": 60,
+   "currency": "coins"
+  },
+  {
+   "id": "boots",
+   "base_cost": 60,
+   "growth": 1.9,
+   "max_level": 12,
+   "currency": "coins"
+  },
+  {
+   "id": "oil",
+   "base_cost": 40,
+   "growth": 1.8,
+   "max_level": 12,
+   "currency": "coins"
+  },
+  {
+   "id": "luck",
+   "base_cost": 70,
+   "growth": 1.75,
+   "max_level": 20,
+   "currency": "coins"
+  }
+ ],
+ "charms": [
+  {
+   "id": "flask",
+   "base_cost": 2,
+   "growth": 1.9,
+   "max_level": 5,
+   "currency": "gems"
+  },
+  {
+   "id": "keen",
+   "base_cost": 2,
+   "growth": 1.6,
+   "max_level": 8,
+   "currency": "gems"
+  },
+  {
+   "id": "rope",
+   "base_cost": 3,
+   "growth": 1.7,
+   "max_level": 5,
+   "currency": "gems"
+  }
+ ],
+ "achievements": [
+  {
+   "id": "foe10",
+   "stat": "foes",
+   "goal": 10
+  },
+  {
+   "id": "foe200",
+   "stat": "foes",
+   "goal": 200
+  },
+  {
+   "id": "chest20",
+   "stat": "chests",
+   "goal": 20
+  },
+  {
+   "id": "moth",
+   "stat": "bosses",
+   "goal": 1
+  },
+  {
+   "id": "shadow",
+   "stat": "bosses",
+   "goal": 2
+  },
+  {
+   "id": "golem",
+   "stat": "bosses",
+   "goal": 3
+  },
+  {
+   "id": "king",
+   "stat": "bosses",
+   "goal": 4
+  },
+  {
+   "id": "deep50",
+   "stat": "depth",
+   "goal": 50
+  },
+  {
+   "id": "deep75",
+   "stat": "depth",
+   "goal": 75
+  },
+  {
+   "id": "gems25",
+   "stat": "gems",
+   "goal": 25
+  }
+ ]
+}
