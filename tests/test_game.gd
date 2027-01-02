@@ -123,7 +123,7 @@ func test_save() -> void:
 	eq(odd.start, 3)
 	eq(odd.wallet.get_amount("coins"), 0.0)
 
-## Only the autopilot, which also buys, at normal speed.
+## Only the careful player, who also buys, at normal speed.
 func test_pacing() -> void:
 	seed(6)
 	var g := DungeonGame.new()

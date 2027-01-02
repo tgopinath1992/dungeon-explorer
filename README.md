@@ -5,7 +5,7 @@ Go down with one lantern and choose a door. Your explorer fights alone, and you 
 A BanianTree Games project, made with Godot 4.7.2. See [IMPLEMENTATION_STATUS.md](IMPLEMENTATION_STATUS.md) for what is done and what is not.
 
 ## Play and change it
-Open the folder in Godot 4.7.2 and press Play, or use a Codespace. The arrows left, up and right choose a door, L changes the light, Space goes in or strikes, H drinks a potion. A switches the autopilot, S changes the speed. Drag to turn the 3D view.
+Open the folder in Godot 4.7.2 and press Play, or use a Codespace. The arrows left, up and right choose a door, L changes the light, Space goes in or strikes, H drinks a potion. S changes the speed. Drag to turn the 3D view.
 
 ```bash
 godot --headless --path . --import

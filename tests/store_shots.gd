@@ -32,7 +32,6 @@ func _ready() -> void:
 
 func scene(i: int) -> void:
 	var g: DungeonGame = main.game
-	main.auto = false
 	g.bosses = [0, 1, 2, 4, 1, 0][i]
 	g.gear.levels = {"sword": i * 7 + 2, "shield": i * 7 + 2, "boots": i, "oil": i, "luck": i} if i < 5 else {}
 	g.charms.levels = {"flask": 2, "keen": i} if i < 5 else {}
