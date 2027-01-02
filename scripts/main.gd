@@ -48,22 +48,22 @@ func _new_game() -> void:
 	game.trip_over.connect(_on_end)
 
 func _on_got(kind: String, v: float) -> void:
-	var p := Vector2(view.size.x * 0.7, view.ground() - view.unit() * 0.5)
+	var p: Vector3 = view.loot_place()
 	match kind:
 		"coins":
 			view.say(p, "+" + BTNumber.short(v), Color("ffe08a"), 34)
-			fly_coins(p, 7)
+			fly_coins(view.spot(p), 7)
 			BT.audio.play("loot", randf_range(0.95, 1.1), 0.6)
 		"gems":
-			view.say(p - Vector2(0, 50), "+%d ◆" % int(v), Color("9adfff"), 36)
+			view.say(p + Vector3(0, 0.5, 0), "+%d ◆" % int(v), Color("9adfff"), 36)
 			view.burst(p, Color("7fd2ff"), 20)
 		"heal":
-			view.say(view.hero_at() - Vector2(0, view.unit()), BT.t("say.heal"), Color("a8ffb4"), 34)
-			view.burst(view.hero_at() - Vector2(0, view.unit() * 0.5), Color("8cf09c"), 20)
+			view.say(view.hero_head(), BT.t("say.heal"), Color("a8ffb4"), 34)
+			view.burst(view.hero_place() + Vector3(0, 1.0, 0), Color("8cf09c"), 20)
 			BT.audio.play("good", 1.3, 0.5)
 		"oil":
-			view.say(view.hero_at() - Vector2(0, view.unit()), BT.t("say.oil"), Color("ffe08a"), 34)
-			view.burst(view.hero_at() - Vector2(0, view.unit() * 0.5), Color("ffcf5a"), 20)
+			view.say(view.hero_head(), BT.t("say.oil"), Color("ffe08a"), 34)
+			view.burst(view.hero_place() + Vector3(0, 1.0, 0), Color("ffcf5a"), 20)
 			BT.audio.play("good", 1.1, 0.5)
 
 func _on_boss(who: String, n: int) -> void:

@@ -1,4 +1,5 @@
 {
+ "hint.turn": "Drag to turn",
  "app.name": "Dungeon Explorer",
  "app.tagline": "One lantern, one endless dungeon.",
  "ui.ok": "Continue",

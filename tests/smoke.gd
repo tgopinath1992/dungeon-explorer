@@ -17,6 +17,13 @@ func _ready() -> void:
 	print("     ", main.game.stats.values, " goals ", main.goals.number)
 	var ok: bool = main.game.bosses > 1 and main.game.stats.value("buys") > 5 and main.goals.number > 1
 	main.air._gift = {}
+	# The view turns when it is dragged.
+	var yaw: float = main.view.yaw
+	main.view.press(Vector2(20, 300))
+	main.view.move(Vector2(60, 300))
+	main.view.move(Vector2(150, 305))
+	main.view.release(Vector2(150, 305))
+	ok = ok and absf(main.view.yaw - yaw) > 0.1 and main.view.has_turned
 	main.air.bring_gift()
 	ok = ok and main.air.touch(main.air.gift_place())
 	main.set_speed(4)

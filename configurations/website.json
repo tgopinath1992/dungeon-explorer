@@ -20,7 +20,7 @@
   "screenshots": [
     {
       "src": "/games/dungeon-explorer/screen-desktop.jpg",
-      "alt": "A fox with a lantern in a mossy hall, with three doors to choose from",
+      "alt": "A fox with a lantern looks at a chest, a wisp and a spring in front of three doors",
       "kind": "desktop"
     },
     {
@@ -30,7 +30,7 @@
     },
     {
       "src": "/games/dungeon-explorer/screen-phone.jpg",
-      "alt": "A fox with a lantern in a mossy hall, with three doors to choose from, on a phone",
+      "alt": "A fox with a lantern looks at a chest, a wisp and a spring in front of three doors, on a phone",
       "kind": "phone"
     },
     {
@@ -44,7 +44,7 @@
   "googlePlayUrl": null,
   "appStoreUrl": null,
   "sourceUrl": "https://github.com/tgopinath1992/dungeon-explorer",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "updatedDate": "2027-01-02",
   "playerMode": [
     "single"
@@ -64,6 +64,7 @@
     "Desktop"
   ],
   "features": [
+    "Real 3D: drag to turn the view, pinch or scroll to come closer",
     "Light is the choice: see more and find more, or stay hidden",
     "Three doors in every room",
     "Four guardians, each with its own rule",
@@ -84,6 +85,7 @@
   "privacyUrl": "/privacy",
   "releaseDate": "2027-01-02",
   "releaseNotes": [
+    "The dungeon is now real 3D with light from your own lantern. Turn each room with your finger.",
     "First playable version, small on purpose."
   ],
   "accessibility": [

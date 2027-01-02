@@ -64,5 +64,5 @@ names = ["hero", "slime", "bat", "mushroom", "stone", "wisp", "beetle", "imp", "
 for im, n in zip(cells("deep-creatures.webp", 4, 3, 384, 4, low=True), names): save(im, f"creatures/{n}.webp", 90)
 names = ["lantern", "sword", "shield", "potion", "chest", "chest_open", "coins", "gem", "tent", "oil", "boots", "key"]
 for im, n in zip(cells("deep-things.webp", 4, 3, 256, 4), names): save(im, f"things/{n}.webp")
-for n in ["camp", "hall", "crystal", "fire"]: scene(f"deep-{n}.webp", f"places/{n}.webp")
+# The painted places stay in documentation/originals: the game shows a 3D scene instead.
 brand(.5, .5, .95, 1, "things/lantern.webp")
